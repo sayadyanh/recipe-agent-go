@@ -1,0 +1,5 @@
+bin/
+docs/
+.git/
+.github/
+*.md

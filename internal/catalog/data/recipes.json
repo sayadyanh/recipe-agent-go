@@ -1,0 +1,684 @@
+{
+ "recipes": [
+  {
+   "id": "orange-chicken",
+   "name": "Orange Chicken",
+   "cuisine": "Chinese-American",
+   "meal": "dinner",
+   "summary": "Crispy chicken thighs in a sticky orange, ginger and garlic glaze.",
+   "minutes": 35,
+   "servings": 4,
+   "difficulty": "medium",
+   "ingredients": [
+    {"item": "chicken thigh", "qty": 600, "unit": "g", "note": "cut into bite-size pieces"},
+    {"item": "egg", "qty": 1, "unit": "piece"},
+    {"item": "cornstarch", "qty": 6, "unit": "tbsp"},
+    {"item": "vegetable oil", "qty": 3, "unit": "tbsp"},
+    {"item": "orange juice", "qty": 240, "unit": "ml"},
+    {"item": "soy sauce", "qty": 2, "unit": "tbsp"},
+    {"item": "honey", "qty": 2, "unit": "tbsp"},
+    {"item": "cider vinegar", "qty": 1, "unit": "tbsp"},
+    {"item": "garlic", "qty": 3, "unit": "piece", "note": "minced"},
+    {"item": "ginger", "qty": 2, "unit": "tsp", "note": "grated"},
+    {"item": "green onion", "qty": 2, "unit": "piece", "note": "sliced"}
+   ],
+   "steps": [
+    "Toss the chicken with the beaten egg, then with 5 tbsp of the cornstarch until every piece is coated.",
+    "Fry the chicken in the oil over medium-high heat in two batches, 5 to 6 minutes per batch, until golden and cooked through.",
+    "In the same pan, simmer the orange juice, soy sauce, honey, vinegar, garlic and ginger for 3 minutes.",
+    "Stir the last 1 tbsp of cornstarch into 2 tbsp of water, add it to the sauce and cook until glossy.",
+    "Return the chicken to the pan, toss to coat and top with green onion."
+   ]
+  },
+  {
+   "id": "chickpea-spinach-curry",
+   "name": "Chickpea and Spinach Curry",
+   "cuisine": "Indian",
+   "meal": "dinner",
+   "summary": "A creamy coconut curry with chickpeas, tomatoes and wilted spinach.",
+   "minutes": 30,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "olive oil", "qty": 1, "unit": "tbsp"},
+    {"item": "onion", "qty": 1, "unit": "piece", "note": "diced"},
+    {"item": "garlic", "qty": 3, "unit": "piece", "note": "minced"},
+    {"item": "ginger", "qty": 2, "unit": "tsp", "note": "grated"},
+    {"item": "curry powder", "qty": 1, "unit": "tbsp"},
+    {"item": "canned tomatoes", "qty": 400, "unit": "g"},
+    {"item": "chickpeas", "qty": 480, "unit": "g", "note": "two cans, drained"},
+    {"item": "coconut milk", "qty": 400, "unit": "ml"},
+    {"item": "spinach", "qty": 150, "unit": "g"},
+    {"item": "salt", "qty": 1, "unit": "tsp"}
+   ],
+   "steps": [
+    "Soften the onion in the oil for 5 minutes, then add the garlic, ginger and curry powder and cook for 1 minute.",
+    "Add the tomatoes, chickpeas and coconut milk and simmer for 15 minutes.",
+    "Stir in the spinach until it wilts and season with the salt."
+   ]
+  },
+  {
+   "id": "lemon-garlic-salmon",
+   "name": "Sheet-Pan Lemon Garlic Salmon",
+   "cuisine": "American",
+   "meal": "dinner",
+   "summary": "Salmon and asparagus roasted on one pan with lemon and garlic.",
+   "minutes": 25,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "salmon", "qty": 600, "unit": "g", "note": "four fillets"},
+    {"item": "asparagus", "qty": 400, "unit": "g", "note": "trimmed"},
+    {"item": "olive oil", "qty": 2, "unit": "tbsp"},
+    {"item": "garlic", "qty": 3, "unit": "piece", "note": "minced"},
+    {"item": "lemon", "qty": 1, "unit": "piece", "note": "half sliced, half juiced"},
+    {"item": "salt", "qty": 0.75, "unit": "tsp"},
+    {"item": "black pepper", "qty": 0.5, "unit": "tsp"}
+   ],
+   "steps": [
+    "Heat the oven to 200 °C (400 °F).",
+    "Toss the asparagus with half the oil and spread it on a sheet pan with the salmon.",
+    "Mix the rest of the oil with the garlic, lemon juice, salt and pepper and brush it over the salmon.",
+    "Lay the lemon slices on top and roast for 12 to 15 minutes, until the salmon flakes."
+   ]
+  },
+  {
+   "id": "beef-broccoli",
+   "name": "Beef and Broccoli Stir-Fry",
+   "cuisine": "Chinese-American",
+   "meal": "dinner",
+   "summary": "Thin-sliced flank steak and broccoli in a savory brown sauce.",
+   "minutes": 25,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "flank steak", "qty": 500, "unit": "g", "note": "sliced thinly across the grain"},
+    {"item": "broccoli", "qty": 400, "unit": "g", "note": "cut into florets"},
+    {"item": "soy sauce", "qty": 3, "unit": "tbsp"},
+    {"item": "brown sugar", "qty": 1.5, "unit": "tbsp"},
+    {"item": "cornstarch", "qty": 1, "unit": "tbsp"},
+    {"item": "garlic", "qty": 3, "unit": "piece", "note": "minced"},
+    {"item": "ginger", "qty": 2, "unit": "tsp", "note": "grated"},
+    {"item": "vegetable oil", "qty": 2, "unit": "tbsp"}
+   ],
+   "steps": [
+    "Whisk the soy sauce, brown sugar, cornstarch and 120 ml of water into a sauce.",
+    "Sear the beef in half the oil over high heat for 2 minutes and set it aside.",
+    "Stir-fry the broccoli in the rest of the oil for 3 minutes, then add the garlic and ginger.",
+    "Add the sauce and the beef and cook until the sauce thickens."
+   ]
+  },
+  {
+   "id": "shakshuka",
+   "name": "Shakshuka",
+   "cuisine": "Middle Eastern",
+   "meal": "breakfast",
+   "summary": "Eggs poached in a spiced tomato and pepper sauce, finished with feta.",
+   "minutes": 30,
+   "servings": 3,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "olive oil", "qty": 2, "unit": "tbsp"},
+    {"item": "onion", "qty": 1, "unit": "piece", "note": "diced"},
+    {"item": "red bell pepper", "qty": 1, "unit": "piece", "note": "diced"},
+    {"item": "garlic", "qty": 3, "unit": "piece", "note": "minced"},
+    {"item": "cumin", "qty": 1, "unit": "tsp"},
+    {"item": "paprika", "qty": 2, "unit": "tsp"},
+    {"item": "canned tomatoes", "qty": 800, "unit": "g"},
+    {"item": "egg", "qty": 6, "unit": "piece"},
+    {"item": "feta", "qty": 60, "unit": "g", "note": "crumbled"},
+    {"item": "parsley", "qty": 2, "unit": "tbsp", "note": "chopped"}
+   ],
+   "steps": [
+    "Cook the onion and pepper in the oil for 6 minutes, then add the garlic, cumin and paprika.",
+    "Add the tomatoes and simmer for 10 minutes until slightly thick.",
+    "Make six wells, crack an egg into each, cover and cook for 6 to 8 minutes.",
+    "Scatter the feta and parsley over the top."
+   ]
+  },
+  {
+   "id": "greek-salad",
+   "name": "Greek Salad",
+   "cuisine": "Greek",
+   "meal": "lunch",
+   "summary": "Tomato, cucumber, red onion, olives and feta with an oregano dressing.",
+   "minutes": 15,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "tomato", "qty": 3, "unit": "piece", "note": "cut into wedges"},
+    {"item": "cucumber", "qty": 1, "unit": "piece", "note": "sliced"},
+    {"item": "red onion", "qty": 0.5, "unit": "piece", "note": "thinly sliced"},
+    {"item": "olives", "qty": 80, "unit": "g"},
+    {"item": "feta", "qty": 150, "unit": "g"},
+    {"item": "olive oil", "qty": 3, "unit": "tbsp"},
+    {"item": "red wine vinegar", "qty": 1, "unit": "tbsp"},
+    {"item": "oregano", "qty": 1, "unit": "tsp"},
+    {"item": "salt", "qty": 0.25, "unit": "tsp"}
+   ],
+   "steps": [
+    "Combine the tomato, cucumber, onion and olives in a large bowl.",
+    "Whisk the oil, vinegar, oregano and salt and pour it over the salad.",
+    "Top with the feta in one piece or in large crumbles."
+   ]
+  },
+  {
+   "id": "red-lentil-soup",
+   "name": "Red Lentil Soup",
+   "cuisine": "Turkish",
+   "meal": "lunch",
+   "summary": "A smooth, warming soup of red lentils, carrot and cumin with lemon.",
+   "minutes": 40,
+   "servings": 6,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "olive oil", "qty": 2, "unit": "tbsp"},
+    {"item": "onion", "qty": 1, "unit": "piece", "note": "diced"},
+    {"item": "carrot", "qty": 2, "unit": "piece", "note": "diced"},
+    {"item": "celery", "qty": 2, "unit": "piece", "note": "diced"},
+    {"item": "garlic", "qty": 3, "unit": "piece", "note": "minced"},
+    {"item": "cumin", "qty": 2, "unit": "tsp"},
+    {"item": "red lentils", "qty": 300, "unit": "g", "note": "rinsed"},
+    {"item": "canned tomatoes", "qty": 400, "unit": "g"},
+    {"item": "vegetable broth", "qty": 1500, "unit": "ml"},
+    {"item": "lemon", "qty": 1, "unit": "piece", "note": "juiced"},
+    {"item": "salt", "qty": 1, "unit": "tsp"}
+   ],
+   "steps": [
+    "Soften the onion, carrot and celery in the oil for 8 minutes, then add the garlic and cumin.",
+    "Add the lentils, tomatoes and broth and simmer for 25 minutes.",
+    "Blend until smooth, then season with the lemon juice and salt."
+   ]
+  },
+  {
+   "id": "spaghetti-bolognese",
+   "name": "Spaghetti Bolognese",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "summary": "A slow-simmered beef and tomato sauce over spaghetti, with parmesan.",
+   "minutes": 60,
+   "servings": 6,
+   "difficulty": "medium",
+   "ingredients": [
+    {"item": "olive oil", "qty": 2, "unit": "tbsp"},
+    {"item": "onion", "qty": 1, "unit": "piece", "note": "finely diced"},
+    {"item": "carrot", "qty": 1, "unit": "piece", "note": "finely diced"},
+    {"item": "celery", "qty": 1, "unit": "piece", "note": "finely diced"},
+    {"item": "garlic", "qty": 3, "unit": "piece", "note": "minced"},
+    {"item": "ground beef", "qty": 500, "unit": "g"},
+    {"item": "tomato paste", "qty": 2, "unit": "tbsp"},
+    {"item": "crushed tomatoes", "qty": 800, "unit": "g"},
+    {"item": "salt", "qty": 1, "unit": "tsp"},
+    {"item": "spaghetti", "qty": 500, "unit": "g"},
+    {"item": "parmesan", "qty": 40, "unit": "g"}
+   ],
+   "steps": [
+    "Cook the onion, carrot and celery in the oil for 8 minutes, then add the garlic.",
+    "Brown the beef, breaking it up, then stir in the tomato paste for 1 minute.",
+    "Add the crushed tomatoes and salt and simmer gently for 40 minutes.",
+    "Cook the spaghetti, toss it with the sauce and serve with parmesan."
+   ]
+  },
+  {
+   "id": "chicken-caesar-salad",
+   "name": "Chicken Caesar Salad",
+   "cuisine": "American",
+   "meal": "lunch",
+   "summary": "Seared chicken breast on crisp romaine with croutons and parmesan.",
+   "minutes": 25,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "chicken breast", "qty": 500, "unit": "g"},
+    {"item": "olive oil", "qty": 1, "unit": "tbsp"},
+    {"item": "salt", "qty": 0.5, "unit": "tsp"},
+    {"item": "black pepper", "qty": 0.5, "unit": "tsp"},
+    {"item": "romaine", "qty": 400, "unit": "g", "note": "chopped"},
+    {"item": "caesar dressing", "qty": 80, "unit": "g"},
+    {"item": "croutons", "qty": 60, "unit": "g"},
+    {"item": "parmesan", "qty": 40, "unit": "g"},
+    {"item": "lemon", "qty": 0.5, "unit": "piece", "note": "cut into wedges"}
+   ],
+   "steps": [
+    "Season the chicken with the salt and pepper and sear it in the oil for 6 minutes per side.",
+    "Rest the chicken for 5 minutes, then slice it.",
+    "Toss the romaine with the dressing, top with the chicken, croutons and parmesan, and serve with lemon."
+   ]
+  },
+  {
+   "id": "black-bean-tacos",
+   "name": "Black Bean Tacos",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "summary": "Spiced black beans in warm corn tortillas with avocado, cheddar and lime.",
+   "minutes": 20,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "black beans", "qty": 480, "unit": "g", "note": "two cans, drained"},
+    {"item": "olive oil", "qty": 1, "unit": "tbsp"},
+    {"item": "cumin", "qty": 1, "unit": "tsp"},
+    {"item": "chili powder", "qty": 1, "unit": "tsp"},
+    {"item": "corn tortilla", "qty": 8, "unit": "piece"},
+    {"item": "avocado", "qty": 2, "unit": "piece", "note": "sliced"},
+    {"item": "red onion", "qty": 0.5, "unit": "piece", "note": "finely diced"},
+    {"item": "cheddar", "qty": 80, "unit": "g", "note": "grated"},
+    {"item": "cilantro", "qty": 0.25, "unit": "cup", "note": "chopped"},
+    {"item": "lime", "qty": 2, "unit": "piece", "note": "cut into wedges"}
+   ],
+   "steps": [
+    "Warm the beans with the oil, cumin, chili powder and a splash of water, mashing a few.",
+    "Heat the tortillas in a dry pan for 30 seconds per side.",
+    "Fill the tortillas with beans, avocado, onion, cheddar and cilantro, and serve with lime."
+   ]
+  },
+  {
+   "id": "tofu-vegetable-stir-fry",
+   "name": "Tofu and Vegetable Stir-Fry",
+   "cuisine": "Chinese",
+   "meal": "dinner",
+   "summary": "Crisp tofu with broccoli, pepper and carrot in a ginger-garlic sauce.",
+   "minutes": 25,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "firm tofu", "qty": 400, "unit": "g", "note": "pressed and cubed"},
+    {"item": "cornstarch", "qty": 2, "unit": "tbsp"},
+    {"item": "vegetable oil", "qty": 2, "unit": "tbsp"},
+    {"item": "broccoli", "qty": 300, "unit": "g", "note": "cut into florets"},
+    {"item": "red bell pepper", "qty": 1, "unit": "piece", "note": "sliced"},
+    {"item": "carrot", "qty": 1, "unit": "piece", "note": "sliced"},
+    {"item": "garlic", "qty": 2, "unit": "piece", "note": "minced"},
+    {"item": "ginger", "qty": 2, "unit": "tsp", "note": "grated"},
+    {"item": "soy sauce", "qty": 3, "unit": "tbsp"},
+    {"item": "brown sugar", "qty": 1, "unit": "tbsp"},
+    {"item": "sesame oil", "qty": 1, "unit": "tsp"}
+   ],
+   "steps": [
+    "Toss the tofu in the cornstarch and fry it in the oil until crisp on all sides, then set it aside.",
+    "Stir-fry the broccoli, pepper and carrot for 4 minutes, then add the garlic and ginger.",
+    "Add the soy sauce, sugar and 60 ml of water, return the tofu and finish with the sesame oil."
+   ]
+  },
+  {
+   "id": "mushroom-risotto",
+   "name": "Mushroom Risotto",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "summary": "Creamy arborio rice with browned mushrooms, butter and parmesan.",
+   "minutes": 40,
+   "servings": 4,
+   "difficulty": "medium",
+   "ingredients": [
+    {"item": "olive oil", "qty": 1, "unit": "tbsp"},
+    {"item": "mushrooms", "qty": 300, "unit": "g", "note": "sliced"},
+    {"item": "onion", "qty": 1, "unit": "piece", "note": "finely diced"},
+    {"item": "garlic", "qty": 2, "unit": "piece", "note": "minced"},
+    {"item": "arborio rice", "qty": 300, "unit": "g"},
+    {"item": "vegetable broth", "qty": 1200, "unit": "ml", "note": "kept hot"},
+    {"item": "butter", "qty": 30, "unit": "g"},
+    {"item": "parmesan", "qty": 50, "unit": "g"},
+    {"item": "salt", "qty": 0.5, "unit": "tsp"}
+   ],
+   "steps": [
+    "Brown the mushrooms in the oil and set them aside.",
+    "Soften the onion and garlic, then stir in the rice for 2 minutes.",
+    "Add the hot broth a ladle at a time, stirring, until the rice is tender, about 20 minutes.",
+    "Stir in the mushrooms, butter, parmesan and salt."
+   ]
+  },
+  {
+   "id": "blueberry-overnight-oats",
+   "name": "Blueberry Overnight Oats",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "summary": "Oats soaked overnight with milk, yogurt and chia, topped with blueberries.",
+   "minutes": 5,
+   "servings": 1,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "rolled oats", "qty": 50, "unit": "g"},
+    {"item": "milk", "qty": 120, "unit": "ml"},
+    {"item": "greek yogurt", "qty": 60, "unit": "g"},
+    {"item": "chia seeds", "qty": 10, "unit": "g"},
+    {"item": "honey", "qty": 2, "unit": "tsp"},
+    {"item": "blueberries", "qty": 75, "unit": "g"}
+   ],
+   "steps": [
+    "Stir the oats, milk, yogurt, chia and honey together in a jar.",
+    "Cover and refrigerate overnight.",
+    "Top with the blueberries in the morning."
+   ]
+  },
+  {
+   "id": "banana-pancakes",
+   "name": "Banana Pancakes",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "summary": "Fluffy pancakes with mashed banana folded into the batter.",
+   "minutes": 25,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "flour", "qty": 190, "unit": "g"},
+    {"item": "sugar", "qty": 2, "unit": "tbsp"},
+    {"item": "baking powder", "qty": 2, "unit": "tsp"},
+    {"item": "salt", "qty": 0.25, "unit": "tsp"},
+    {"item": "milk", "qty": 300, "unit": "ml"},
+    {"item": "egg", "qty": 1, "unit": "piece"},
+    {"item": "banana", "qty": 2, "unit": "piece", "note": "mashed"},
+    {"item": "butter", "qty": 30, "unit": "g", "note": "melted, plus more for the pan"}
+   ],
+   "steps": [
+    "Whisk the flour, sugar, baking powder and salt in a bowl.",
+    "Whisk the milk, egg, banana and melted butter, then fold into the dry mix until just combined.",
+    "Cook 60 ml of batter at a time on a buttered pan until bubbles form, then flip."
+   ]
+  },
+  {
+   "id": "tomato-basil-pasta",
+   "name": "Cherry Tomato and Basil Pasta",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "summary": "Spaghetti tossed with blistered cherry tomatoes, garlic, basil and parmesan.",
+   "minutes": 20,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "spaghetti", "qty": 400, "unit": "g"},
+    {"item": "olive oil", "qty": 4, "unit": "tbsp"},
+    {"item": "garlic", "qty": 4, "unit": "piece", "note": "sliced"},
+    {"item": "cherry tomatoes", "qty": 500, "unit": "g"},
+    {"item": "red pepper flakes", "qty": 0.5, "unit": "tsp"},
+    {"item": "salt", "qty": 0.75, "unit": "tsp"},
+    {"item": "basil", "qty": 0.5, "unit": "cup", "note": "torn"},
+    {"item": "parmesan", "qty": 40, "unit": "g"}
+   ],
+   "steps": [
+    "Cook the spaghetti and save a cup of the pasta water.",
+    "Cook the garlic in the oil for 1 minute, add the tomatoes and pepper flakes and cook until they burst.",
+    "Toss with the pasta, salt and a splash of pasta water, then add the basil and parmesan."
+   ]
+  },
+  {
+   "id": "chicken-noodle-soup",
+   "name": "Chicken Noodle Soup",
+   "cuisine": "American",
+   "meal": "lunch",
+   "summary": "Classic chicken soup with egg noodles, carrot, celery and thyme.",
+   "minutes": 40,
+   "servings": 6,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "olive oil", "qty": 1, "unit": "tbsp"},
+    {"item": "onion", "qty": 1, "unit": "piece", "note": "diced"},
+    {"item": "carrot", "qty": 2, "unit": "piece", "note": "sliced"},
+    {"item": "celery", "qty": 2, "unit": "piece", "note": "sliced"},
+    {"item": "garlic", "qty": 2, "unit": "piece", "note": "minced"},
+    {"item": "chicken broth", "qty": 2000, "unit": "ml"},
+    {"item": "chicken breast", "qty": 400, "unit": "g"},
+    {"item": "thyme", "qty": 1, "unit": "tsp"},
+    {"item": "egg noodles", "qty": 200, "unit": "g"},
+    {"item": "parsley", "qty": 2, "unit": "tbsp", "note": "chopped"}
+   ],
+   "steps": [
+    "Soften the onion, carrot, celery and garlic in the oil for 6 minutes.",
+    "Add the broth, chicken and thyme and simmer for 20 minutes, then shred the chicken.",
+    "Add the noodles and cook until tender, then stir in the parsley."
+   ]
+  },
+  {
+   "id": "egg-fried-rice",
+   "name": "Egg Fried Rice",
+   "cuisine": "Chinese",
+   "meal": "dinner",
+   "summary": "Day-old rice stir-fried with egg, peas, carrots and green onion.",
+   "minutes": 20,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "vegetable oil", "qty": 2, "unit": "tbsp"},
+    {"item": "egg", "qty": 3, "unit": "piece", "note": "beaten"},
+    {"item": "garlic", "qty": 2, "unit": "piece", "note": "minced"},
+    {"item": "peas and carrots", "qty": 200, "unit": "g"},
+    {"item": "cooked rice", "qty": 600, "unit": "g", "note": "ideally a day old"},
+    {"item": "soy sauce", "qty": 2, "unit": "tbsp"},
+    {"item": "sesame oil", "qty": 2, "unit": "tsp"},
+    {"item": "green onion", "qty": 3, "unit": "piece", "note": "sliced"}
+   ],
+   "steps": [
+    "Scramble the eggs in half the oil, then set them aside.",
+    "Stir-fry the garlic and peas and carrots in the rest of the oil for 2 minutes.",
+    "Add the rice and fry until hot, then add the soy sauce, sesame oil, eggs and green onion."
+   ]
+  },
+  {
+   "id": "garlic-butter-shrimp",
+   "name": "Garlic Butter Shrimp",
+   "cuisine": "American",
+   "meal": "dinner",
+   "summary": "Shrimp seared in garlic butter with lemon and parsley, ready in 15 minutes.",
+   "minutes": 15,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "shrimp", "qty": 500, "unit": "g"},
+    {"item": "olive oil", "qty": 1, "unit": "tbsp"},
+    {"item": "butter", "qty": 40, "unit": "g"},
+    {"item": "garlic", "qty": 5, "unit": "piece", "note": "minced"},
+    {"item": "red pepper flakes", "qty": 0.25, "unit": "tsp"},
+    {"item": "lemon", "qty": 1, "unit": "piece", "note": "juiced"},
+    {"item": "parsley", "qty": 3, "unit": "tbsp", "note": "chopped"},
+    {"item": "salt", "qty": 0.5, "unit": "tsp"}
+   ],
+   "steps": [
+    "Sear the shrimp in the oil for 1 to 2 minutes per side and set them aside.",
+    "Melt the butter, add the garlic and pepper flakes and cook for 1 minute.",
+    "Return the shrimp with the lemon juice, salt and parsley and toss."
+   ]
+  },
+  {
+   "id": "guacamole",
+   "name": "Guacamole",
+   "cuisine": "Mexican",
+   "meal": "snack",
+   "summary": "Chunky avocado dip with lime, tomato, onion, jalapeño and cilantro.",
+   "minutes": 10,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "avocado", "qty": 3, "unit": "piece"},
+    {"item": "lime", "qty": 1, "unit": "piece", "note": "juiced"},
+    {"item": "red onion", "qty": 0.25, "unit": "piece", "note": "finely diced"},
+    {"item": "tomato", "qty": 1, "unit": "piece", "note": "seeded and diced"},
+    {"item": "jalapeño", "qty": 1, "unit": "piece", "note": "minced"},
+    {"item": "cilantro", "qty": 0.25, "unit": "cup", "note": "chopped"},
+    {"item": "salt", "qty": 0.5, "unit": "tsp"}
+   ],
+   "steps": [
+    "Mash the avocados with the lime juice, leaving some chunks.",
+    "Fold in the onion, tomato, jalapeño, cilantro and salt."
+   ]
+  },
+  {
+   "id": "classic-hummus",
+   "name": "Classic Hummus",
+   "cuisine": "Middle Eastern",
+   "meal": "snack",
+   "summary": "Smooth chickpea and tahini dip with lemon, garlic and olive oil.",
+   "minutes": 10,
+   "servings": 6,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "chickpeas", "qty": 480, "unit": "g", "note": "two cans, drained"},
+    {"item": "tahini", "qty": 4, "unit": "tbsp"},
+    {"item": "lemon juice", "qty": 3, "unit": "tbsp"},
+    {"item": "garlic", "qty": 1, "unit": "piece"},
+    {"item": "cumin", "qty": 0.5, "unit": "tsp"},
+    {"item": "salt", "qty": 0.75, "unit": "tsp"},
+    {"item": "olive oil", "qty": 2, "unit": "tbsp", "note": "for serving"}
+   ],
+   "steps": [
+    "Blend the chickpeas, tahini, lemon juice, garlic, cumin and salt with 60 ml of cold water until very smooth.",
+    "Spread in a bowl and finish with the olive oil."
+   ]
+  },
+  {
+   "id": "mediterranean-quinoa-salad",
+   "name": "Mediterranean Quinoa Salad",
+   "cuisine": "Mediterranean",
+   "meal": "lunch",
+   "summary": "Quinoa with chickpeas, cucumber, cherry tomatoes and a lemon dressing.",
+   "minutes": 25,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "quinoa", "qty": 200, "unit": "g", "note": "rinsed"},
+    {"item": "chickpeas", "qty": 240, "unit": "g", "note": "one can, drained"},
+    {"item": "cucumber", "qty": 1, "unit": "piece", "note": "diced"},
+    {"item": "cherry tomatoes", "qty": 250, "unit": "g", "note": "halved"},
+    {"item": "red onion", "qty": 0.5, "unit": "piece", "note": "finely diced"},
+    {"item": "parsley", "qty": 0.5, "unit": "cup", "note": "chopped"},
+    {"item": "lemon juice", "qty": 3, "unit": "tbsp"},
+    {"item": "olive oil", "qty": 3, "unit": "tbsp"},
+    {"item": "salt", "qty": 0.75, "unit": "tsp"}
+   ],
+   "steps": [
+    "Simmer the quinoa in 400 ml of water for 15 minutes, then let it cool.",
+    "Whisk the lemon juice, oil and salt.",
+    "Toss the quinoa with the chickpeas, vegetables, parsley and dressing."
+   ]
+  },
+  {
+   "id": "beef-chili",
+   "name": "Beef and Bean Chili",
+   "cuisine": "Tex-Mex",
+   "meal": "dinner",
+   "summary": "A hearty chili of ground beef, kidney beans, tomatoes and warm spices.",
+   "minutes": 60,
+   "servings": 6,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "olive oil", "qty": 1, "unit": "tbsp"},
+    {"item": "onion", "qty": 1, "unit": "piece", "note": "diced"},
+    {"item": "red bell pepper", "qty": 1, "unit": "piece", "note": "diced"},
+    {"item": "garlic", "qty": 3, "unit": "piece", "note": "minced"},
+    {"item": "ground beef", "qty": 500, "unit": "g"},
+    {"item": "chili powder", "qty": 2, "unit": "tbsp"},
+    {"item": "cumin", "qty": 2, "unit": "tsp"},
+    {"item": "canned tomatoes", "qty": 800, "unit": "g"},
+    {"item": "kidney beans", "qty": 480, "unit": "g", "note": "two cans, drained"},
+    {"item": "salt", "qty": 1, "unit": "tsp"}
+   ],
+   "steps": [
+    "Cook the onion and pepper in the oil for 6 minutes, then add the garlic.",
+    "Brown the beef, then stir in the chili powder and cumin.",
+    "Add the tomatoes, beans and salt and simmer for 40 minutes, stirring now and then."
+   ]
+  },
+  {
+   "id": "vegetable-omelette",
+   "name": "Spinach and Mushroom Omelette",
+   "cuisine": "French",
+   "meal": "breakfast",
+   "summary": "A three-egg omelette filled with spinach, mushrooms and cheddar.",
+   "minutes": 10,
+   "servings": 1,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "egg", "qty": 3, "unit": "piece"},
+    {"item": "milk", "qty": 2, "unit": "tbsp"},
+    {"item": "butter", "qty": 10, "unit": "g"},
+    {"item": "mushrooms", "qty": 3, "unit": "piece", "note": "sliced"},
+    {"item": "spinach", "qty": 1, "unit": "cup"},
+    {"item": "cheddar", "qty": 30, "unit": "g", "note": "grated"},
+    {"item": "salt", "qty": 0.125, "unit": "tsp"}
+   ],
+   "steps": [
+    "Whisk the eggs with the milk and salt.",
+    "Cook the mushrooms in the butter for 3 minutes, add the spinach until it wilts, then set aside.",
+    "Pour the eggs into the pan, cook until almost set, then fill with the vegetables and cheddar and fold."
+   ]
+  },
+  {
+   "id": "chocolate-chip-cookies",
+   "name": "Chocolate Chip Cookies",
+   "cuisine": "American",
+   "meal": "dessert",
+   "summary": "Chewy brown-sugar cookies packed with semisweet chocolate chips.",
+   "minutes": 30,
+   "servings": 24,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "butter", "qty": 225, "unit": "g", "note": "softened"},
+    {"item": "brown sugar", "qty": 200, "unit": "g"},
+    {"item": "sugar", "qty": 100, "unit": "g"},
+    {"item": "egg", "qty": 2, "unit": "piece"},
+    {"item": "vanilla extract", "qty": 2, "unit": "tsp"},
+    {"item": "flour", "qty": 280, "unit": "g"},
+    {"item": "baking soda", "qty": 1, "unit": "tsp"},
+    {"item": "salt", "qty": 0.5, "unit": "tsp"},
+    {"item": "chocolate chips", "qty": 340, "unit": "g"}
+   ],
+   "steps": [
+    "Heat the oven to 180 °C (350 °F).",
+    "Beat the butter and both sugars until creamy, then beat in the eggs and vanilla.",
+    "Mix in the flour, baking soda and salt, then fold in the chocolate chips.",
+    "Bake rounded spoonfuls for 10 to 12 minutes and cool on the tray for 5 minutes."
+   ]
+  },
+  {
+   "id": "apple-crumble",
+   "name": "Apple Crumble",
+   "cuisine": "British",
+   "meal": "dessert",
+   "summary": "Cinnamon apples under a buttery oat and brown-sugar crumble.",
+   "minutes": 50,
+   "servings": 6,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "apple", "qty": 5, "unit": "piece", "note": "peeled and sliced"},
+    {"item": "lemon juice", "qty": 1, "unit": "tbsp"},
+    {"item": "cinnamon", "qty": 1.5, "unit": "tsp"},
+    {"item": "sugar", "qty": 2, "unit": "tbsp"},
+    {"item": "flour", "qty": 80, "unit": "g"},
+    {"item": "rolled oats", "qty": 80, "unit": "g"},
+    {"item": "brown sugar", "qty": 80, "unit": "g"},
+    {"item": "butter", "qty": 80, "unit": "g", "note": "cold, cubed"}
+   ],
+   "steps": [
+    "Heat the oven to 190 °C (375 °F).",
+    "Toss the apples with the lemon juice, cinnamon and sugar in a baking dish.",
+    "Rub the flour, oats, brown sugar and butter together into crumbs and scatter over the apples.",
+    "Bake for 35 minutes until golden and bubbling."
+   ]
+  },
+  {
+   "id": "peanut-noodles",
+   "name": "Peanut Noodles",
+   "cuisine": "Thai-inspired",
+   "meal": "dinner",
+   "summary": "Rice noodles in a lime and peanut sauce with carrot, green onion and peanuts.",
+   "minutes": 20,
+   "servings": 4,
+   "difficulty": "easy",
+   "ingredients": [
+    {"item": "rice noodles", "qty": 250, "unit": "g"},
+    {"item": "peanut butter", "qty": 4, "unit": "tbsp"},
+    {"item": "tamari", "qty": 3, "unit": "tbsp"},
+    {"item": "lime juice", "qty": 2, "unit": "tbsp"},
+    {"item": "brown sugar", "qty": 2, "unit": "tsp"},
+    {"item": "garlic", "qty": 1, "unit": "piece", "note": "grated"},
+    {"item": "sesame oil", "qty": 2, "unit": "tsp"},
+    {"item": "carrot", "qty": 2, "unit": "piece", "note": "cut into matchsticks"},
+    {"item": "green onion", "qty": 3, "unit": "piece", "note": "sliced"},
+    {"item": "peanuts", "qty": 30, "unit": "g", "note": "chopped"}
+   ],
+   "steps": [
+    "Soak or cook the noodles as the packet says, then rinse in cold water.",
+    "Whisk the peanut butter, tamari, lime juice, sugar, garlic and sesame oil with 60 ml of warm water.",
+    "Toss the noodles with the sauce, carrot and green onion and top with the peanuts."
+   ]
+  }
+ ]
+}
