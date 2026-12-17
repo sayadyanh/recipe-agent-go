@@ -7,9 +7,82 @@
 A cooking agent in Go. Claude plans the answer; an MCP server supplies the facts.
 Nutrition is computed in code from USDA data, never estimated by the model.
 
-```sh
-recipe-agent "Plan three vegetarian dinners under 30 minutes and give me one shopping list"
+A real run (`claude-opus-5-5`, medium effort). Lines starting with `→` and `✓` are the agent's tool calls on the MCP server:
+
+```text
+$ recipe-agent "Plan three vegetarian dinners under 30 minutes for 4 people, with calories per serving, and one shopping list"
+→ search_recipes {"diets":["vegetarian"],"meal":"dinner","max_minutes":30,"limit":10}
+✓ search_recipes (1 ms)
+→ shopping_list {"recipes":[{"id":"black-bean-tacos","servings":4},{"id":"tomato-basil-pasta","servings":4},{"id":"tofu-vegetable-stir-fry","servings":4}]}
+✓ shopping_list (2 ms)
+Here are three vegetarian dinners for 4. Each one takes 25 minutes or less.
+
+| Dinner | ID | Time | Calories per serving | Protein per serving |
+|---|---|---|---|---|
+| Black Bean Tacos | `black-bean-tacos` | 20 min | 506 | 17.4 g |
+| Cherry Tomato and Basil Pasta | `tomato-basil-pasta` | 20 min | 561 | 17.3 g |
+| Tofu and Vegetable Stir-Fry | `tofu-vegetable-stir-fry` | 25 min | 291 | 20.9 g |
+
+Traditional parmesan is made with animal rennet, which some vegetarians avoid. If that matters to you,
+buy a vegetarian hard cheese for the pasta. Some cheddar uses it too, so check the label.
+
+## Shopping list (for 4 servings of each dinner)
 ```
+
+<details>
+<summary>The rest of the answer: the shopping list</summary>
+
+```text
+**Fruit and vegetables**
+- 2 avocados
+- ½ cup basil
+- 300 g broccoli
+- 1 medium carrot
+- 500 g cherry tomatoes
+- ¼ cup cilantro
+- 6 garlic cloves
+- 2 tsp ginger
+- 2 limes
+- 1 red bell pepper
+- 1 medium red onion
+
+**Dairy**
+- 80 g cheddar
+- 40 g parmesan
+
+**Fridge**
+- 400 g firm tofu
+
+**Bakery**
+- 8 corn tortillas
+
+**Pantry**
+- 5 tbsp olive oil
+- 2 tbsp vegetable oil
+- 1 tsp sesame oil
+- 3 tbsp soy sauce
+- 400 g spaghetti
+
+**Canned food**
+- 480 g black beans (about two 15-oz cans, drained)
+
+**Baking**
+- 1 tbsp brown sugar
+- 2 tbsp cornstarch
+
+**Spices**
+- 1 tsp chili powder
+- 1 tsp cumin
+- ½ tsp red pepper flakes
+- ¾ tsp salt
+
+You probably already have most of the oils, spices and baking items.
+```
+
+</details>
+
+The times, calories and protein come from `search_recipes` and the amounts from `shopping_list`. Claude chose
+the recipes, wrote the table and added the notes about parmesan and canned beans.
 
 ![Demo: listing and calling the MCP tools](docs/demo.gif)
 
